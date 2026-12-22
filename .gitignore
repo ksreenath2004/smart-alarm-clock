@@ -1,0 +1,31 @@
+# Arduino build outputs
+build/
+*.hex
+*.elf
+*.bin
+*.map
+*.eep
+*.lss
+*.sym
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Editor / IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
